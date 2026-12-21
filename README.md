@@ -189,7 +189,7 @@ Why this structure:
 |---|---|---|---|
 | [flash-attention](https://github.com/Dao-AILab/flash-attention) | Core dense attention kernel baseline used by most modern sparse-attention work. | Repo | kernel, baseline |
 | [Block-Sparse-Attention](https://github.com/mit-han-lab/Block-Sparse-Attention) | MIT Han Lab repository for block-sparse attention kernels and related efficient-attention work. | Repo | kernel, block-sparse |
-| [SparseEngine](https://github.com/CURRENTF/SparseEngine) | Lets sparse attention methods manage their own KV cache layouts and eviction policies under a shared scheduler. | [arXiv 2026.09](https://arxiv.org/abs/2609.39068) | LLM, serving, KV cache |
+| [SparseEngine](https://github.com/CURRENTF/SparseEngine) | Lets sparse attention methods manage their own KV cache layouts and eviction policies under a shared scheduler. | [ICLR 2027](https://arxiv.org/abs/2609.39068) | LLM, serving, KV cache |
 
 ## Contributing
 
